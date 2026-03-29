@@ -1,0 +1,2 @@
+{"prompt": "Explain how metformin works", "chosen": "Metformin lowers blood glucose mainly by reducing hepatic glucose production and improving insulin sensitivity.", "rejected": "Metformin is a tablet for sugar and works somehow in the body."}
+{"prompt": "What is LoRA?", "chosen": "LoRA is a parameter-efficient fine-tuning method that trains small adapter weights instead of all model parameters.", "rejected": "LoRA is some AI thing for training models."}

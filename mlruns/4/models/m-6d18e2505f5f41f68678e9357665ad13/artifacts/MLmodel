@@ -1,0 +1,23 @@
+artifact_path: file:C:/Users/deepanshu.p.sharma/OneDrive - Accenture/Desktop/study/mlops-beginner-course/mlruns/4/models/m-6d18e2505f5f41f68678e9357665ad13/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.14.3
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.8.0
+    skops_trusted_types: null
+mlflow_version: 3.10.1
+model_id: m-6d18e2505f5f41f68678e9357665ad13
+model_size_bytes: 2325844
+model_uuid: m-6d18e2505f5f41f68678e9357665ad13
+prompts: null
+run_id: 415e2a23700b46e5a0793567a0faef89
+utc_time_created: '2026-03-21 14:57:35.619016'
